@@ -1509,6 +1509,17 @@
 "group": "main",
 "status": "published",
 "topic": "साधन"
+},
+{
+"id": "connect",
+"icon": "🚩",
+"name": "KDN-KIDO Connect Hub",
+"sub": "सब platforms एक जगह — जुड़ो",
+"cat": "t",
+"href": "./connect.html",
+"group": "main",
+"status": "published",
+"topic": "साधन"
 }
 ]
 }
