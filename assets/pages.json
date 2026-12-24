@@ -1520,6 +1520,17 @@
 "group": "main",
 "status": "published",
 "topic": "साधन"
+},
+{
+"id": "sehat-directory",
+"icon": "🚪",
+"name": "सेहत सेवा डायरेक्टरी",
+"sub": "नया द्वार",
+"cat": "t",
+"href": "./sehat-directory.html",
+"group": "auto",
+"status": "published",
+"topic": "सेहत"
 }
 ]
 }
