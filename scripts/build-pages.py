@@ -28,7 +28,7 @@ def main():
     d['pages']=[p for p in d['pages'] if p['href'].lstrip('./') in files]
     for f in files:
         if f in have:continue
-        name,sub=meta(f);d['pages'].append({'id':f[:-5],'icon':'🚪','name':name,'sub':sub,'cat':'t','href':'./'+f,'group':'auto','status':'published'})
+        name,sub=meta(f);d['pages'].append({'id':f[:-5],'icon':'🚪','name':name,'sub':sub,'cat':'t','href':'./'+f,'group':'main','status':'published'})
     for p in d['pages']:p['topic']=topic(p)
     new=json.dumps(d,ensure_ascii=False,indent=0)+'\n'
     if '--check' in sys.argv:
